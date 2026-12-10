@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TROPEIRO — Soluções em Compras para o Agronegócio</title>
+  <meta name="description" content="A TROPEIRO conecta sua operação aos melhores fornecedores do agro, com mais poder de compra, transparência e segurança. Compre com a nossa equipe ou pelo Tropeiro App.">
+  <meta name="theme-color" content="#0f2a1d">
+  <meta property="og:title" content="TROPEIRO — Comprar bem não é sorte. É método.">
+  <meta property="og:description" content="Mais poder de compra, transparência e segurança para a sua operação no agro.">
+  <meta property="og:image" content="assets/img/hero-banner.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,500;0,700;1,500;1,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero-banner.jpg" media="(min-width: 861px)">
+  <link rel="preload" as="image" href="assets/img/hero-banner-m.jpg" media="(max-width: 860px)">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Ícones (sprite) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9z"/><circle cx="8" cy="8" r="1.6"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15"/><path d="M5 19l7-7"/></symbol>
+    <symbol id="i-handshake" viewBox="0 0 24 24"><path d="M2 11l4-4 4 2 3-2 4 1 5 4"/><path d="M6 7v7l4 4 2-1 2 2 2-1 3-3-3-4M10 18l-2-2M13 17l-2-2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+    <symbol id="i-whats" viewBox="0 0 24 24"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19l-4 1z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-1.9-1-1 .8a4 4 0 0 1-2.2-2.2l.8-1-1-1.9L9 9.5z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============ CABEÇALHO ============ -->
+<header class="header" id="topo">
+  <div class="container header__inner">
+    <a class="header__logo" href="#topo" aria-label="TROPEIRO — Soluções em Compras, voltar ao início">
+      <img src="assets/logo/tropeiro-horizontal.svg" alt="TROPEIRO — Soluções em Compras · Agronegócio" width="200" height="68">
+    </a>
+    <nav class="nav" id="nav" aria-label="Navegação principal">
+      <ul>
+        <li><a href="#vantagens">Vantagens</a></li>
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#operacao">Operação</a></li>
+        <li><a href="#resultados">Resultados</a></li>
+      </ul>
+      <a class="btn btn--primary btn--caps nav__cta-mobile" href="#contato" data-track="cta_especialista" data-track-local="menu_mobile">Fale com um especialista</a>
+    </nav>
+    <a class="btn btn--primary btn--sm btn--caps header__cta" href="#contato" data-track="cta_especialista" data-track-local="header">
+      <span class="header__cta-long">Fale com um especialista</span><span class="header__cta-short">Especialista</span>
+    </a>
+    <button class="header__toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Abrir menu">
+      <svg class="ic"><use href="#i-menu"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ============ 1–2. BANNER ============ -->
+  <section class="hero" aria-labelledby="hero-titulo">
+    <picture class="hero__bg">
+      <source media="(max-width: 860px)" srcset="assets/img/hero-banner-m.jpg" width="1080" height="1920">
+      <img src="assets/img/hero-banner.jpg" alt="" width="1920" height="669" fetchpriority="high">
+    </picture>
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow eyebrow--light">Soluções em compras para o agronegócio</p>
+        <h1 id="hero-titulo" class="hero__title">Comprar bem <br class="br-desk">não é sorte. <em>É método.</em></h1>
+        <p class="hero__lead">A TROPEIRO conecta sua operação aos melhores fornecedores do agro, com mais poder de compra, transparência e segurança. O jeito certo de comprar, para fazer seu negócio ir mais longe.</p>
+        <div class="actions">
+          <a class="btn btn--primary btn--lg btn--caps" href="#contato" data-track="cta_especialista" data-track-local="hero">
+            Fale com um especialista <svg class="ic"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="btn btn--ghost-light btn--lg btn--caps" href="#vantagens" data-track="cta_beneficios" data-track-local="hero">Conheça os benefícios</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. MUITO PRAZER, SOMOS A TROPEIRO ============ -->
+  <section class="section section--white stage-sec" id="sobre" aria-labelledby="sobre-titulo">
+    <div class="stage stage--card-right">
+      <picture class="stage__bg">
+        <source media="(max-width: 860px)" srcset="assets/img/sobre-bg-m.jpg" width="1080" height="1920">
+        <img src="assets/img/sobre-bg.jpg" alt="Tropeiro a cavalo conduz tropa de mulas carregadas por estrada de terra" width="1758" height="800" loading="lazy">
+      </picture>
+      <div class="stage__card">
+        <p class="eyebrow">Quem somos</p>
+        <h2 id="sobre-titulo" class="h2">Muito prazer, <em>somos a TROPEIRO.</em></h2>
+        <p class="lead">Nascemos no agro, para o agro. Unimos tecnologia, relacionamento e experiência de mercado para oferecer compras com confiança, do insumo ao implemento.</p>
+        <ul class="highlights">
+          <li><span class="highlights__ic"><svg class="ic"><use href="#i-handshake"/></svg></span>Parceria de longo prazo</li>
+          <li><span class="highlights__ic"><svg class="ic"><use href="#i-leaf"/></svg></span>Especialistas no agro</li>
+          <li><span class="highlights__ic"><svg class="ic"><use href="#i-shield"/></svg></span>Confiabilidade em toda a cadeia</li>
+          <li><span class="highlights__ic"><svg class="ic"><use href="#i-chart"/></svg></span>Resultados reais no campo</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. O INIMIGO OCULTO DA MARGEM ============ -->
+  <section class="section section--white stage-sec" id="margem" aria-labelledby="margem-titulo">
+    <div class="stage stage--card-left">
+      <picture class="stage__bg">
+        <source media="(max-width: 860px)" srcset="assets/img/margem-bg-m.jpg" width="1080" height="1920">
+        <img src="assets/img/margem-bg.jpg" alt="Produtora consulta o celular no estábulo, ao lado de um cavalo" width="1758" height="800" loading="lazy">
+      </picture>
+      <div class="stage__card">
+        <p class="eyebrow">Poder de compra</p>
+        <h2 id="margem-titulo" class="h2">O inimigo oculto <em>da margem.</em></h2>
+        <p class="lead">Sem um bom poder de compra, cada insumo custa mais e sua rentabilidade fica no campo.</p>
+        <ul class="feats">
+          <li class="feat">
+            <details name="margem-feats">
+              <summary>
+                <span class="feat__ic"><svg class="ic"><use href="#i-tag"/></svg></span>
+                <h3 class="feat__t">Preços mais competitivos</h3>
+                <svg class="ic feat__chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </summary>
+              <p>Acesso a condições especiais com fornecedores de confiança.</p>
+            </details>
+          </li>
+          <li class="feat">
+            <details name="margem-feats">
+              <summary>
+                <span class="feat__ic"><svg class="ic"><use href="#i-layers"/></svg></span>
+                <h3 class="feat__t">Mais volume, mais vantagem</h3>
+                <svg class="ic feat__chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </summary>
+              <p>Compras coletivas para aumentar seu poder de negociação.</p>
+            </details>
+          </li>
+          <li class="feat">
+            <details name="margem-feats">
+              <summary>
+                <span class="feat__ic"><svg class="ic"><use href="#i-clock"/></svg></span>
+                <h3 class="feat__t">Menos tempo e mais foco</h3>
+                <svg class="ic feat__chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </summary>
+              <p>Deixe a negociação com a gente e foque no que realmente importa: sua operação.</p>
+            </details>
+          </li>
+          <li class="feat">
+            <details name="margem-feats">
+              <summary>
+                <span class="feat__ic"><svg class="ic"><use href="#i-chart"/></svg></span>
+                <h3 class="feat__t">Gestão eficiente</h3>
+                <svg class="ic feat__chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </summary>
+              <p>Processos simplificados e maior controle das suas compras.</p>
+            </details>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. DOIS CAMINHOS ============ -->
+  <section class="section section--green solucoes" id="solucoes" aria-labelledby="solucoes-titulo">
+    <img class="solucoes__bg" src="assets/img/solucoes-bg.jpg" alt="" width="1920" height="800" loading="lazy">
+    <div class="container">
+      <header class="section__head section__head--center">
+        <p class="eyebrow eyebrow--light">Soluções</p>
+        <h2 id="solucoes-titulo" class="h2">Dois caminhos para comprar com <em>método.</em></h2>
+        <p class="lead">Tenha a mesma experiência e vantagens da Tropeiro de onde estiver.</p>
+      </header>
+
+      <div class="paths">
+        <article class="path">
+          <h3 class="h3">TROPEIRO <span class="path__dash">–</span> Soluções em compras</h3>
+          <ul class="checks">
+            <li><svg class="ic"><use href="#i-check"/></svg>Escolha os produtos que precisa</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Receba cotações</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Compare</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Negocie com segurança</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Acompanhe seu pedido</li>
+          </ul>
+          <a class="btn btn--primary btn--lg btn--caps" href="#" data-wa="servico" data-track="whatsapp_click" data-track-local="solucoes_servico">
+            Fale com um especialista <svg class="ic"><use href="#i-arrow"/></svg>
+          </a>
+        </article>
+
+        <article class="path path--app">
+          <div class="path__phone">
+            <img src="assets/app/mockup-app.png" alt="Tela inicial do Tropeiro App: escolha entre “Tenho uma propriedade” e “Sou fornecedor”" width="522" height="820" loading="lazy">
+          </div>
+          <h3 class="h3">TROPEIRO APP</h3>
+          <p class="path__sub">Leve a Tropeiro no seu bolso.</p>
+          <ul class="checks">
+            <li><svg class="ic"><use href="#i-check"/></svg>Faça cotações em minutos</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Acompanhe seus pedidos</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Compare preços e fornecedores</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Receba alertas e novidades</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Gestão completa da sua operação</li>
+          </ul>
+          <!-- SIMULAÇÃO: link provisório da loja (iPhone → App Store; demais → Google Play). Ajustar em CONFIG.stores (js/main.js). -->
+          <a class="btn btn--outline-light btn--lg btn--caps js-app-download" href="#" target="_blank" rel="noopener" data-pending="links-lojas" data-track="download_app" data-track-local="solucoes_app">
+            Baixe o app agora <svg class="ic"><use href="#i-arrow"/></svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6. POR QUE A TROPEIRO? ============ -->
+  <section class="section section--light" id="vantagens" aria-labelledby="vantagens-titulo">
+    <div class="container">
+      <header class="section__head section__head--center">
+        <p class="eyebrow">Vantagens</p>
+        <h2 id="vantagens-titulo" class="h2">Por que a <em>TROPEIRO?</em></h2>
+      </header>
+      <div class="benefits">
+        <article class="benefit">
+          <img class="benefit__img" src="assets/img/vant-condicoes.jpg" alt="Produtor compara duas propostas impressas em um armazém de insumos" width="900" height="600" loading="lazy">
+          <h3 class="h4">Condições exclusivas</h3>
+          <p>Acesso a fornecedores selecionados e com melhores preços.</p>
+        </article>
+        <article class="benefit">
+          <img class="benefit__img" src="assets/img/vant-compras.jpg" alt="Usuário preenche uma nova requisição de compra no Tropeiro App, com o sistema aberto no notebook" width="900" height="675" loading="lazy">
+          <h3 class="h4">Mais segurança nas suas compras</h3>
+          <p>Processos claros e fornecedores confiáveis.</p>
+        </article>
+        <article class="benefit">
+          <img class="benefit__img" src="assets/img/vant-organizacao-app.jpg" alt="Celular mostrando o painel gerencial do Tropeiro App com economia, compras e atalhos" width="900" height="675" loading="lazy">
+          <h3 class="h4">Mais organização para sua operação</h3>
+          <p>Tudo em um só lugar, com histórico e relatórios.</p>
+        </article>
+        <article class="benefit">
+          <img class="benefit__img" src="assets/img/vant-atendimento.jpg" alt="Especialista conversa com um produtor rural e faz anotações" width="900" height="600" loading="lazy">
+          <h3 class="h4">Atendimento próximo e especialista</h3>
+          <p>Um time que entende do seu negócio e fala a sua língua.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 7. O QUE MUDA NA SUA OPERAÇÃO? ============ -->
+  <section class="section section--deep" id="operacao" aria-labelledby="operacao-titulo">
+    <div class="container">
+      <header class="section__head">
+        <p class="eyebrow eyebrow--light">Operação</p>
+        <h2 id="operacao-titulo" class="h2">O que muda na sua <em>operação?</em></h2>
+      </header>
+      <ul class="changes">
+        <li class="change">
+          <h3 class="change__t">Mais <em>poder de compra</em></h3>
+          <p>Melhores condições e maior rentabilidade.</p>
+        </li>
+        <li class="change">
+          <h3 class="change__t">Mais <em>controle</em></h3>
+          <p>Visão completa das suas aquisições.</p>
+        </li>
+        <li class="change">
+          <h3 class="change__t">Mais <em>eficiência</em></h3>
+          <p>Menos burocracia e mais tempo no campo.</p>
+        </li>
+        <li class="change">
+          <h3 class="change__t">Mais <em>tempo</em></h3>
+          <p>Você no que importa: fazer seu negócio crescer.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 8. COMO FUNCIONA ============ -->
+  <section class="section section--white" id="como-funciona" aria-labelledby="funciona-titulo">
+    <div class="container">
+      <header class="section__head section__head--center">
+        <p class="eyebrow">Passo a passo</p>
+        <h2 id="funciona-titulo" class="h2">Como <em>funciona</em></h2>
+        <p class="lead">Um processo simples e transparente para você comprar melhor.</p>
+      </header>
+      <ol class="steps">
+        <li class="step"><span class="step__n">1</span><h3 class="h4">Solicite sua cotação</h3></li>
+        <li class="step"><span class="step__n">2</span><h3 class="h4">Receba propostas de fornecedores</h3></li>
+        <li class="step"><span class="step__n">3</span><h3 class="h4">Compare e negocie com segurança</h3></li>
+        <li class="step"><span class="step__n">4</span><h3 class="h4">Acompanhe seu pedido</h3></li>
+        <li class="step"><span class="step__n">5</span><h3 class="h4">Receba e impulsione sua operação</h3></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 9. NÚMEROS ============ -->
+  <section class="section section--deep resultados" id="resultados" aria-labelledby="resultados-titulo">
+    <img class="resultados__bg" src="assets/img/resultados-bg.jpg" alt="" width="1920" height="1080" loading="lazy">
+    <div class="container">
+      <header class="section__head section__head--center">
+        <p class="eyebrow eyebrow--light">Resultados</p>
+        <h2 id="resultados-titulo" class="h2">Números que mostram o <em>nosso compromisso</em></h2>
+      </header>
+      <dl class="numbers">
+        <div class="number"><dt data-count="15" data-prefix="+">+15</dt><dd>anos de experiência no agro</dd></div>
+        <div class="number"><dt data-count="50" data-prefix="+">+50</dt><dd>fornecedores parceiros em todo o Brasil</dd></div>
+        <div class="number"><dt>0%</dt><dd>de custo adicional para o produtor rural</dd></div>
+        <div class="number"><dt data-count="100" data-suffix="%">100%</dt><dd>foco em resultados para a sua operação</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ 10. DIAGNÓSTICO ============ -->
+  <section class="section section--white" id="diagnostico" aria-labelledby="diagnostico-titulo">
+    <div class="container diag">
+      <div class="diag__text">
+        <p class="eyebrow">Diagnóstico gratuito</p>
+        <h2 id="diagnostico-titulo" class="h2">Em 30 minutos, você enxerga quanto resultado está <em>escondido nas suas compras.</em></h2>
+        <p class="lead">Uma conversa técnica, direta e sem compromisso.</p>
+        <p class="diag__p">Você sai com clareza sobre as principais oportunidades da sua operação.</p>
+        <p class="diag__p diag__p--strong">Decidir o que fazer com elas é com você.</p>
+        <ul class="diag__list">
+          <li><svg class="ic"><use href="#i-check"/></svg>Análise do seu processo de compras</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Identificação das principais oportunidades</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Estimativa de economia potencial</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Sem custo e sem compromisso</li>
+        </ul>
+      </div>
+
+      <!-- PENDÊNCIA: sem endpoint (CONFIG.formEndpoint), o envio abre o WhatsApp com os dados preenchidos. -->
+      <form class="form" id="form-diagnostico" novalidate>
+        <h3 class="form__title">Solicite seu diagnóstico</h3>
+        <div class="field">
+          <label for="f-nome">Nome completo <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-nome" name="nome" type="text" autocomplete="name" required>
+          <p class="field__err" id="f-nome-err" hidden>Informe seu nome completo.</p>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-whats">WhatsApp <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-whats" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(00) 0 0000-0000" required>
+            <p class="field__err" id="f-whats-err" hidden>Informe um WhatsApp com DDD.</p>
+          </div>
+          <div class="field">
+            <label for="f-email">E-mail</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email">
+            <p class="field__err" id="f-email-err" hidden>Confira o e-mail informado.</p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-tipo">Tipo de operação <span class="req" aria-hidden="true">*</span></label>
+          <select id="f-tipo" name="tipo" required>
+            <option value="" selected disabled>Selecione...</option>
+            <option>Haras</option>
+            <option>Centro de Treinamento Equestre (CTE)</option>
+            <option>Pecuária Leiteira</option>
+            <option>Pecuária de Corte</option>
+            <option>Agricultura</option>
+            <option>Outra</option>
+          </select>
+          <p class="field__err" id="f-tipo-err" hidden>Selecione o tipo de operação.</p>
+        </div>
+        <div class="field">
+          <label for="f-volume">Volume mensal aproximado de compras&nbsp;<span class="req" aria-hidden="true">*</span></label>
+          <select id="f-volume" name="volume" required>
+            <option value="" selected disabled>Selecione...</option>
+            <option>R$50 mil a R$100 mil</option>
+            <option>R$100 mil a R$250 mil</option>
+            <option>Acima de R$250 mil</option>
+            <option>Abaixo de R$50 mil</option>
+          </select>
+          <p class="field__err" id="f-volume-err" hidden>Selecione o volume aproximado.</p>
+        </div>
+        <div class="field">
+          <label for="f-msg">Conte brevemente sobre sua operação</label>
+          <textarea id="f-msg" name="mensagem" rows="3"></textarea>
+        </div>
+        <button class="btn btn--primary btn--lg btn--caps btn--block" type="submit">Solicitar meu Diagnóstico <svg class="ic"><use href="#i-arrow"/></svg></button>
+        <p class="form__legal">Sem spam. Suas informações são tratadas com total confidencialidade.</p>
+        <div class="form__status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ 11. CHAMADA FINAL ============ -->
+  <section class="final" id="contato" aria-labelledby="contato-titulo">
+    <img class="final__bg" src="assets/img/hero-lavoura.jpg" alt="" width="1800" height="1199" loading="lazy">
+    <div class="container final__inner">
+      <h2 id="contato-titulo" class="h2">Sua operação pode <em>comprar melhor.</em></h2>
+      <p class="lead">Fale agora com um especialista da TROPEIRO e descubra como comprar com mais vantagem, segurança e confiança para o seu negócio.</p>
+      <div class="actions actions--center">
+        <a class="btn btn--primary btn--lg btn--caps" href="#" data-wa="diagnostico" data-track="whatsapp_click" data-track-local="chamada_final">
+          <svg class="ic"><use href="#i-whats"/></svg> Fale com um especialista
+        </a>
+      </div>
+      <ul class="final__contacts">
+        <li><a href="#" data-wa="geral" data-track="whatsapp_click" data-track-local="chamada_final_numero"><svg class="ic"><use href="#i-whats"/></svg>(31) 9 9726-6055</a></li>
+        <li><a href="mailto:contato@tropeiroagro.com.br" data-track="email_click" data-track-local="chamada_final"><svg class="ic"><use href="#i-mail"/></svg>contato@tropeiroagro.com.br</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ RODAPÉ ============ -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <img src="assets/logo/tropeiro-horizontal.svg" alt="TROPEIRO — Soluções em Compras · Agronegócio" width="220" height="75" loading="lazy">
+      <p>Nascemos no agro, para o agro. Tecnologia, relacionamento e experiência de mercado para você comprar com confiança.</p>
+    </div>
+    <nav class="footer__nav" aria-label="Rodapé">
+      <h2 class="footer__h">Navegação</h2>
+      <ul>
+        <li><a href="#sobre">Quem somos</a></li>
+        <li><a href="#solucoes">Soluções</a></li>
+        <li><a href="#vantagens">Vantagens</a></li>
+        <li><a href="#operacao">Operação</a></li>
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#resultados">Resultados</a></li>
+        <li><a href="#diagnostico">Diagnóstico</a></li>
+      </ul>
+    </nav>
+    <div class="footer__contact">
+      <h2 class="footer__h">Contato</h2>
+      <ul>
+        <li><a href="#" data-wa="geral" data-track="whatsapp_click" data-track-local="rodape"><svg class="ic"><use href="#i-whats"/></svg>(31) 9 9726-6055</a></li>
+        <li><a href="mailto:contato@tropeiroagro.com.br" data-track="email_click" data-track-local="rodape"><svg class="ic"><use href="#i-mail"/></svg>contato@tropeiroagro.com.br</a></li>
+        <li><a href="https://www.instagram.com/tropeiroagro/" target="_blank" rel="noopener" data-track="instagram_click" data-track-local="rodape"><svg class="ic"><use href="#i-insta"/></svg>@tropeiroagro</a></li>
+        <li><a href="https://app.tropeiroagro.com.br" target="_blank" rel="noopener" data-track="acesso_app" data-track-local="rodape"><svg class="ic"><use href="#i-globe"/></svg>app.tropeiroagro.com.br</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <p>© <span id="ano">2026</span> TROPEIRO Soluções em Compras. Todos os direitos reservados.</p>
+    <p><a href="#" class="js-privacy" data-pending="politica-privacidade">Política de privacidade</a></p>
+    <p class="footer__sig">Comprar bem não é sorte. É método.</p>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
